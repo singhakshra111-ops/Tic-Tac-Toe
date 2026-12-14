@@ -44,3 +44,7 @@ Tic-Tac-Toe/
 Akshara Singh
 
 GitHub: [singhakshra111-ops](https://github.com/singhakshra111-ops)
+
+## 📸 Screenshot
+
+![Tic Tac Toe](screenshots/tic-tac-toe.png)
